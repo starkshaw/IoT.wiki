@@ -1,4 +1,4 @@
-原文作者：Intel
+原文作者：Intel  
 中文翻译：Stark Shaw
 
 ##概览
