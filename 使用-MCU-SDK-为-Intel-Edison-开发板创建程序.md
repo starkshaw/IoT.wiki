@@ -14,3 +14,10 @@ MCU 应用程序以稍高于 Viper 内核的级别运行，并且独立地控制
 MCU 驱动提供了 IPC 协议——支持开发者下载 MCU 应用程序至开发板。
 
 <img src="https://software.intel.com/sites/default/files/did_feeds_images/4335AAD2-4104-48BC-8F26-127EB1102AF8/4335AAD2-4104-48BC-8F26-127EB1102AF8-imageId=78a88837-3b20-4f47-9cb5-0e56f795102e.png">
+
+##MCU 子系统##
+MCU 子系统包含了一块低耗电的 Minute Intel 架构的基于 486 的 CPU 系统，同时具有 Intel 奔腾架构的兼容性，I/O (IPC, I²C, GPIO, HSU, DMA) 以及 SRAM。MCU 子系统包含：
+- Minute Intel 架构的基于 486 的 CPU 系统，同时与 Intel 奔腾架构兼容；
+- 当处于完全活动 D0 设备状态时 CPU 频率为 100 MHz, 当处于 S0ix “活动空闲”休眠状态时 CPU 频率降至 38.4 MHz；
+- SRAM: 192 KB SRAM 分别分配给代码以及数据；
+- IPC: MCU 提供了一套 IPC 机制以供子系统控制 MCU 及 Intel 架构核心之间的基于进程的通信；
