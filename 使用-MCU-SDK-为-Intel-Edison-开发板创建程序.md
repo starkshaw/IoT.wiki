@@ -40,4 +40,10 @@ MCU SDK 的组件请见下图：
 - Cygwin 可在 Windows 环境下运行 Linux 脚本；
 - Toolchain 是为 Intel® Edison Linux* OS 设计的 GCC 交叉编译链；
 - Launcher 为 MCU SDK 启动器的用户界面；
-- Script and tools 用以设置环境变量、下载程序、控制设备等。
+- Script and tools 用以设置环境变量、加载程序、控制设备等。
+
+## MCU 应用程序
+一个为 Intel Edison 开发版设计的 MCU 应用程序是一个运行在 Viper* 之上的用户应用程序；Viper 为风河提供的实时操作系统。MCU 应用程序的二进制文件存储在 Linux* 的 RootFS 并且在 Linux 内核启动时由 MCU 驱动加载。一个 MCU 应用程序可以独立地控制 GPIO 和 UART；收集以及预处理传感器数据；以及与主 CPU （一枚 Intel Atom 处理器）通信；甚至，主 CPU 可以在 MCU 运行时进入低功耗模式。Intel 提供一个 MCU SDK 和一组 API 以帮助开发者开发 MCU 应用程序。
+
+## 宿主侧界面
+
